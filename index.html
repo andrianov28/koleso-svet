@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Автосервис «Колесо» – ролик</title>
+<style>
+  :root { --bg:#14171B; --accent:#F0B429; --muted:#C9CFD6; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100dvh; background: var(--bg); color: #fff;
+    font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    display: flex; flex-direction: column; align-items: center;
+    padding: 16px 14px 28px; gap: 14px;
+  }
+  .bar { width: 100%; max-width: 520px; display: flex; align-items: center; gap: 10px; }
+  .mark {
+    width: 40px; height: 40px; border-radius: 50%; flex: none;
+    border: 3px solid var(--accent); display: grid; place-items: center;
+    font-family: "Arial Black", Arial, sans-serif; font-weight: 900; color: #fff; font-size: 20px;
+  }
+  .title { font-weight: 800; font-size: 16px; line-height: 1.2; }
+  .sub { color: var(--muted); font-size: 12px; margin-top: 2px; }
+  video {
+    width: 100%; max-width: 520px; height: auto; border-radius: 14px;
+    background: #000; display: block; box-shadow: 0 12px 40px rgba(0,0,0,.5);
+  }
+  .hint { color: var(--muted); font-size: 13px; text-align: center; max-width: 520px; }
+  .links { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+  a.btn {
+    text-decoration: none; color: #14171B; background: var(--accent);
+    font-weight: 800; font-size: 14px; padding: 10px 16px; border-radius: 10px;
+  }
+  a.plain { color: var(--accent); font-size: 13px; align-self: center; }
+</style>
+</head>
+<body>
+  <div class="bar">
+    <div class="mark">К</div>
+    <div>
+      <div class="title">Автосервис «Колесо»</div>
+      <div class="sub">Световые приборы · короткий ролик</div>
+    </div>
+  </div>
+
+  <video id="v" src="koleso-svet.mp4" poster="poster.jpg" controls playsinline preload="metadata"></video>
+
+  <div class="hint">Черновик монтажа. Если запись не запускается – нажмите на кнопку ниже.</div>
+  <div class="links">
+    <a class="btn" href="koleso-svet.mp4" download>Скачать видео</a>
+    <a class="plain" href="koleso-svet-light.mp4">Лёгкая версия, 5 МБ</a>
+  </div>
+</body>
+</html>
